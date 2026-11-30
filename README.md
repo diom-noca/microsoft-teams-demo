@@ -1,10 +1,10 @@
 # Microsoft Teams: update a message status and download the record
 
-The [Microsoft Teams integration](https://noca.ai/integrations/microsoft-teams/) connects Noca to Microsoft Teams messages. This demo is a public page with three fictional messages. It does not sign in to a live Microsoft Teams account.
+The [Microsoft Teams integration](https://noca.ai/integrations/microsoft-teams/) connects Noca to Microsoft Teams messages. This demo is a public page that resembles the product, using mock data. It does not sign in to a live account.
 
 ## What the demo does
 
-The list has three fictional messages for Harbor Analytics GmbH, Northwind Retail Inc., and Lumen Freight LLC. Each has a status. Changing a status downloads an updated record.
+The page is laid out like the product and filled with mock records for Harbor Analytics GmbH, Northwind Retail Inc., and Lumen Freight LLC. Changing a status downloads an updated record.
 
 There is no public Noca URL yet. Add it to `demo_url` when the published view link loads without a sign-in.
 
@@ -26,7 +26,7 @@ flowchart LR
 ## The exact prompt
 
 ```text
-Create a public page that shows a Microsoft Teams message list. Prefill three fictional messages for Harbor Analytics GmbH, Northwind Retail Inc., and Lumen Freight LLC, each with a status. Changing a status downloads an updated record. Do not connect a live Microsoft Teams account. No login.
+Create a public page that looks like a Microsoft Teams channel named Vendor support. Show a channel list and a chat thread about invoice INV-2026-0142 from Maya Cohen at Harbor Analytics GmbH, plus threads for Northwind Retail Inc. and Lumen Freight LLC. Show sender and time. Changing a message status downloads the conversation record. Do not connect a live Microsoft Teams account. No login.
 ```
 
 ## How it works
