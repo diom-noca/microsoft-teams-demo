@@ -5,7 +5,7 @@ pages: https://diom-noca.github.io/microsoft-teams-demo/
 one_liner: A prompt builds a public page with three Microsoft Teams messages, and a download when a status changes.
 product: Microsoft Teams Integration
 product_url: https://noca.ai/integrations/microsoft-teams/
-demo_url:
+demo_url: https://app.noca.ai/s/yOI87KX
 signup_url: https://app.noca.ai/signup
 signup_utm: utm_source=github&utm_medium=referral&utm_campaign=microsoft-teams-demo
 pages_signup_utm: utm_source=github_pages&utm_medium=referral&utm_campaign=microsoft-teams-demo
@@ -37,7 +37,7 @@ related:
     url: https://noca.ai/compare/noca-vs-zapier/
 faqs:
   - q: Where is the live demo?
-    a: A public view URL is added here after the message page is published in Noca. Until then, the prompt in demo/prompt.md is the demo.
+    a: Open the live Microsoft Teams demo at https://app.noca.ai/s/yOI87KX. It shows fictional conversations and does not connect to a live Microsoft Teams account.
   - q: Does this demo connect to a live Microsoft Teams account?
     a: No. It uses three fictional messages so the demo does not need a paid Microsoft Teams account. Harbor Analytics GmbH, Northwind Retail Inc., and Lumen Freight LLC are not real customers.
   - q: What should happen when a status changes?
